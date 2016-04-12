@@ -10,6 +10,7 @@ __RFC__
 	+--------+------+---------+---------+
 	|   7    | int  |   int   |  bytes  |
 	+--------+------+---------+---------+
+
 ```
 
     * We don't need to know if the client exists or not (client's responsability).
